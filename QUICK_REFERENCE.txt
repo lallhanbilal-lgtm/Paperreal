@@ -1,0 +1,136 @@
+╔══════════════════════════════════════════════════════════════╗
+║                  📱 PAPERIFY QUICK REFERENCE                  ║
+║                    Payment System Guide                       ║
+╚══════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────┐
+│ 💰 PAYMENT ACCOUNT                                           │
+├──────────────────────────────────────────────────────────────┤
+│ Number: 03448007154                                          │
+│ Method: JazzCash / EasyPaisa                                 │
+│ Owner: [Adult Guardian Name]                                 │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ 💵 PRICING PLANS                                             │
+├──────────────────────────────────────────────────────────────┤
+│ 1. Short Term   → PKR 650  → 14 days → All books            │
+│ 2. Monthly      → PKR 900  → 30 days → 2 books only         │
+│ 3. Ultimate     → PKR 1300 → 30 days → All books            │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ 🔗 IMPORTANT LINKS                                           │
+├──────────────────────────────────────────────────────────────┤
+│ Website:      http://localhost:3000                          │
+│ Admin Panel:  http://localhost:3000/admin/payments           │
+│ Data Folder:  d:\Real web\data\                              │
+│ Payments:     d:\Real web\data\payments.json                 │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ ⚡ QUICK COMMANDS                                            │
+├──────────────────────────────────────────────────────────────┤
+│ Start Server:                                                │
+│   cd "d:\Real web"                                           │
+│   node index.js                                              │
+│                                                              │
+│ Stop Server:                                                 │
+│   Press Ctrl + C                                             │
+│                                                              │
+│ Backup Data:                                                 │
+│   copy "d:\Real web\data\payments.json" payments_backup.json│
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ ✅ DAILY CHECKLIST                                           │
+├──────────────────────────────────────────────────────────────┤
+│ Morning (9 AM):                                              │
+│   [ ] Check JazzCash/EasyPaisa for new payments             │
+│   [ ] Open Admin Panel                                       │
+│   [ ] Approve valid payments                                 │
+│   [ ] Verify server is running                               │
+│                                                              │
+│ Evening (6 PM):                                              │
+│   [ ] Check for new payments                                 │
+│   [ ] Approve pending requests                               │
+│   [ ] Backup payments.json                                   │
+│   [ ] Check for customer messages                            │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ 🔍 HOW TO APPROVE PAYMENT                                    │
+├──────────────────────────────────────────────────────────────┤
+│ 1. Customer pays to 03448007154                              │
+│ 2. Check your JazzCash/EasyPaisa account                     │
+│ 3. Note the Transaction ID (11 digits)                       │
+│ 4. Go to: http://localhost:3000/admin/payments               │
+│ 5. Find matching Transaction ID                              │
+│ 6. Click "View Screenshot" to verify                         │
+│ 7. Click "Approve" button                                    │
+│ 8. Customer gets instant access!                             │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ 🚨 EMERGENCY CONTACTS                                        │
+├──────────────────────────────────────────────────────────────┤
+│ JazzCash Support:   111-124-444                              │
+│ EasyPaisa Support:  111-003-737                              │
+│ Your Payment No:    03448007154                              │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ ⚠️ SECURITY RULES                                            │
+├──────────────────────────────────────────────────────────────┤
+│ ✓ ALWAYS verify Transaction ID matches                       │
+│ ✓ ALWAYS check screenshot date                               │
+│ ✓ ALWAYS confirm payment in your account                     │
+│ ✓ NEVER share payment account PIN                            │
+│ ✓ NEVER approve without verification                         │
+│ ✓ NEVER delete payments.json file                            │
+│ ✓ ALWAYS get adult help for financial decisions              │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ 🎯 WHAT HAPPENS AFTER PAYMENT                                │
+├──────────────────────────────────────────────────────────────┤
+│ Short Term (PKR 650):                                        │
+│   → Access to ALL books                                      │
+│   → Unlimited paper generation                               │
+│   → Valid for 14 days                                        │
+│                                                              │
+│ Monthly (PKR 900):                                           │
+│   → User selects 2 books                                     │
+│   → 30 papers per book                                       │
+│   → Valid for 30 days                                        │
+│   → ONLY selected books visible                              │
+│                                                              │
+│ Ultimate (PKR 1300):                                         │
+│   → Access to ALL books                                      │
+│   → Unlimited paper generation                               │
+│   → Valid for 30 days                                        │
+│   → Priority support                                         │
+└──────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────┐
+│ 📊 TRACK YOUR SUCCESS                                        │
+├──────────────────────────────────────────────────────────────┤
+│ This Week:                                                   │
+│   Payments Received: _____                                   │
+│   Revenue: PKR _____                                         │
+│   Active Users: _____                                        │
+│                                                              │
+│ This Month:                                                  │
+│   Total Payments: _____                                      │
+│   Total Revenue: PKR _____                                   │
+│   New Customers: _____                                       │
+└──────────────────────────────────────────────────────────────┘
+
+╔══════════════════════════════════════════════════════════════╗
+║  🎉 SYSTEM IS SECURE AND READY TO USE!                      ║
+║                                                              ║
+║  Remember: Always get adult supervision for payments!       ║
+║  Keep this card handy for quick reference.                  ║
+╚══════════════════════════════════════════════════════════════╝
+
+Print this and keep it near your computer! 📌
